@@ -1,10 +1,7 @@
 # LeadCapture
 ## Multi-Channel Business Enquiry & Lead Management System
 
-**Created by Cindy Swigelaar**  
-*Independent Business Operations & Digital Solutions Provider*
-
-LeadCapture is a practical business operations solution designed to help businesses collect, organise, track and manage customer enquiries from multiple communication channels in one central location.
+LeadCapture is a simple practical business operations solution designed to help businesses collect, organise, track and manage customer enquiries from multiple communication channels in one central location.
 
 The system demonstrates how accessible digital tools can be combined to improve enquiry management, customer follow-ups, internal coordination and business visibility without requiring expensive CRM software.
 
