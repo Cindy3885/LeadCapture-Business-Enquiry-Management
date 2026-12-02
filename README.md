@@ -28,7 +28,7 @@ Important enquiries may be overlooked, follow-ups may be delayed and management 
 
 LeadCapture provides a centralised enquiry management process using Google Forms and Google Sheets.
 
-Customers submit their enquiries through a single digital form. Their information is automatically recorded in a central register, where employees can manage each enquiry from initial contact through to its final outcome.
+Customers submit their enquiries through a single digital form that's been shared across various channels (website, WhatsApp etc). Their information is automatically recorded in a central register, where employees can manage each enquiry from initial contact through to its final outcome.
 
 The system also includes a management dashboard that provides an overview of enquiry activity and employee performance.
 
@@ -97,6 +97,12 @@ It includes:
 ### Dashboard — Employee Performance
 
 ![LeadCapture Dashboard - Part 2](dashboard_02.png)
+
+### 1 Form shared via multiple channels
+
+(whatsapp.png)
+
+(website.png)
 
 ---
 
