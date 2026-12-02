@@ -1,7 +1,8 @@
 # LeadCapture
 ## Multi-Channel Business Enquiry & Lead Management System
 
-LeadCapture is a simple practical business operations solution designed to help businesses collect, organise, track and manage customer enquiries from multiple communication channels in one central location.
+
+LeadCapture is a practical business operations solution designed to help businesses collect, organise, track and manage customer enquiries from multiple communication channels in one central location.
 
 The system demonstrates how accessible digital tools can be combined to improve enquiry management, customer follow-ups, internal coordination and business visibility without requiring expensive CRM software.
 
@@ -27,57 +28,59 @@ Important enquiries may be overlooked, follow-ups may be delayed and management 
 
 LeadCapture provides a centralised enquiry management process using Google Forms and Google Sheets.
 
-Customers submit their enquiries through a single digital form. Their information is automatically recorded in a central register, where employees can manage the enquiry from initial contact through to its final outcome.
+Customers submit their enquiries through a single digital form. Their information is automatically recorded in a central register, where employees can manage each enquiry from initial contact through to its final outcome.
 
 The system also includes a management dashboard that provides an overview of enquiry activity and employee performance.
 
-## 3. How the System Works
+---
 
-**Step 1 — Enquiry Submission**
+## 3. Digital Enquiry Form
 
-A customer completes the Business Enquiry Form, providing their contact details, service requirements and enquiry information.
+The Business Enquiry Form collects customer contact details, business information, service requirements and enquiry details.
 
-**Step 2 — Centralised Data Collection**
+Customers can also specify their preferred contact method and indicate which channel they used to contact the business.
 
-Submitted information is automatically transferred into a Google Sheets response register.
+### Form — Customer and Business Details
 
-**Step 3 — Lead Management**
+![Business Enquiry Form - Part 1](enquiry_form_1.png)
 
-Employees can manage each enquiry by recording:
+### Form — Enquiry and Contact Options
 
-- Lead status
-- Assigned employee
-- Priority level
-- Next follow-up date
-- Follow-up notes
-- Enquiry outcome
-
-**Step 4 — Performance Monitoring**
-
-A dashboard uses spreadsheet formulas to summarise enquiry activity, lead outcomes, communication channels and employee performance.
+![Business Enquiry Form - Part 2](enquiry_form_2.png)
 
 ---
 
-## 4. Key Features
+## 4. Centralised Enquiry Register
 
-### Digital Enquiry Form
-- Centralised customer enquiry form.
-- Customer and business contact details.
-- Service and enquiry categorisation.
-- Preferred contact method.
-- Original enquiry channel identification.
+Form submissions are automatically transferred into a Google Sheets register.
 
-### Enquiry Register
-- Automatic collection of form responses.
-- Centralised enquiry records.
-- Lead status tracking.
-- Employee assignment.
-- Priority management.
-- Follow-up scheduling.
-- Follow-up notes.
-- Outcome tracking.
+The register provides a central location for managing enquiries and recording important follow-up information.
 
-### Management Dashboard
+Management fields include:
+
+- Lead Status
+- Assigned To
+- Priority
+- Next Follow-Up Date
+- Follow-Up Notes
+- Outcome
+
+### Enquiry Register — Customer Information
+
+![Enquiry Register - Part 1](enquiry_register_1.png)
+
+### Enquiry Register — Lead Management
+
+![Enquiry Register - Part 2](enquiry_register_2.png)
+
+---
+
+## 5. Management Dashboard
+
+The dashboard uses spreadsheet formulas to summarise enquiry activity and provide management visibility.
+
+It includes:
+
 - Total enquiries received.
 - New enquiries.
 - Converted customers.
@@ -87,9 +90,45 @@ A dashboard uses spreadsheet formulas to summarise enquiry activity, lead outcom
 - Lead outcome reporting.
 - Conversion-rate calculations.
 
+### Dashboard — Enquiry Overview
+
+![LeadCapture Dashboard - Part 1](dashboard_1.png)
+
+### Dashboard — Employee Performance
+
+![LeadCapture Dashboard - Part 2](dashboard_02.png)
+
 ---
 
-## 5. Technology Used
+## 6. Key Features
+
+### Digital Enquiry Collection
+- Centralised customer enquiry form.
+- Customer and business contact details.
+- Service and enquiry categorisation.
+- Preferred contact method.
+- Original enquiry channel identification.
+
+### Enquiry Management
+- Automatic collection of form responses.
+- Centralised enquiry records.
+- Lead status tracking.
+- Employee assignment.
+- Priority management.
+- Follow-up scheduling.
+- Follow-up notes.
+- Outcome tracking.
+
+### Performance Monitoring
+- Enquiry activity overview.
+- Communication channel breakdown.
+- Employee performance monitoring.
+- Lead outcome reporting.
+- Conversion-rate calculations.
+
+---
+
+## 7. Technology Used
 
 - **Google Forms** — Digital enquiry collection.
 - **Google Sheets** — Centralised data management and lead tracking.
@@ -97,7 +136,7 @@ A dashboard uses spreadsheet formulas to summarise enquiry activity, lead outcom
 
 ---
 
-## 6. Business Benefits
+## 8. Business Benefits
 
 LeadCapture demonstrates how a straightforward digital workflow can help businesses:
 
@@ -112,7 +151,7 @@ LeadCapture demonstrates how a straightforward digital workflow can help busines
 
 ---
 
-## 7. Project Development
+## 9. Project Development & Testing
 
 This project was developed as a practical demonstration of business process improvement and digital operations.
 
@@ -124,11 +163,11 @@ The development process involved:
 - Creating lead-management fields and dropdown options.
 - Developing dashboard calculations.
 - Testing the system using fictional customer enquiries.
-- Submitting additional test enquiries to verify that the information and dashboard calculations updated correctly.
+- Submitting additional test enquiries to verify that information and dashboard calculations updated correctly.
 
 ---
 
-## 8. Project Scope & Limitations
+## 10. Project Scope & Limitations
 
 LeadCapture is a working portfolio demonstration built using Google Forms and Google Sheets.
 
@@ -146,7 +185,7 @@ These could be considered for future development.
 
 ---
 
-## 9. Skills Demonstrated
+## 11. Skills Demonstrated
 
 - Business process analysis.
 - Workflow design.
@@ -163,7 +202,7 @@ These could be considered for future development.
 
 ---
 
-## 10. Project Outcome
+## 12. Project Outcome
 
 LeadCapture demonstrates how a business can move from scattered customer enquiries to a more organised and measurable enquiry-management process.
 
@@ -175,4 +214,4 @@ It reflects an approach focused on identifying everyday business challenges and 
 
 **Concept, business process design and project development:** Cindy Swigelaar
 
-© 2026 Cindy Swigelaar. All rights reserved.
+
